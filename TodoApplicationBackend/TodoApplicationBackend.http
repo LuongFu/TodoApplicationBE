@@ -1,0 +1,6 @@
+@TodoApplicationBackend_HostAddress = http://localhost:5120
+
+GET {{TodoApplicationBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
